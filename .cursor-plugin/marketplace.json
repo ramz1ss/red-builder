@@ -1,0 +1,17 @@
+{
+  "name": "red-builder",
+  "owner": {
+    "name": "RAMZISS"
+  },
+  "metadata": {
+    "description": "Red Builder plugin for building, checking, and improving code and websites.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "red-builder",
+      "source": "./plugins/red-builder",
+      "description": "Red Builder helps coding agents build, check, and improve code and websites with clear plans, careful reviews, real verification, and approval before anything is published."
+    }
+  ]
+}

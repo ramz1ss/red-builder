@@ -1,0 +1,24 @@
+{
+  "name": "red-builder",
+  "displayName": "Red Builder",
+  "version": "0.1.0",
+  "description": "Red Builder helps coding agents build, check, and improve code and websites with clear plans, careful reviews, real verification, and approval before anything is published.",
+  "author": {
+    "name": "RAMZISS"
+  },
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "developer-tools",
+  "keywords": [
+    "red-builder",
+    "workflow",
+    "principles",
+    "websites",
+    "seo",
+    "review",
+    "verification",
+    "scroll-motion"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
